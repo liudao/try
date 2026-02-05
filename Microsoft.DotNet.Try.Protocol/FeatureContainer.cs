@@ -12,7 +12,7 @@ namespace Microsoft.DotNet.Try.Protocol
         private readonly CompositeDisposable _disposables = new CompositeDisposable();
         private readonly Dictionary<string, object> _features =
             new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
-        private List<(string, object)> _featureProperties;
+        private List<FeatureProperty> _featureProperties;
 
 
         public IReadOnlyDictionary<string, object> Features => _features;
@@ -29,8 +29,8 @@ namespace Microsoft.DotNet.Try.Protocol
             _features.Add(feature.Name, feature);
         }
 
-        public List<(string Name, object Value)> FeatureProperties => _featureProperties ?? (_featureProperties = new List<(string, object)>()); // TODO: (FeatureProperties) replace tuple with a class
+        public List<FeatureProperty> FeatureProperties => _featureProperties ?? (_featureProperties = new List<FeatureProperty>());
 
-        public void AddProperty(string name, object value) => FeatureProperties.Add((name, value));
+        public void AddProperty(string name, object value) => FeatureProperties.Add(new FeatureProperty(name, value));
     }
 }
