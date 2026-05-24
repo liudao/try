@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CubixAI — 智能未来，触手可及</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="2" y="2" width="12" height="12" rx="2" fill="url(#grad1)"/>
+            <rect x="18" y="2" width="12" height="12" rx="2" fill="url(#grad2)" opacity="0.7"/>
+            <rect x="2" y="18" width="12" height="12" rx="2" fill="url(#grad3)" opacity="0.7"/>
+            <rect x="18" y="18" width="12" height="12" rx="2" fill="url(#grad1)"/>
+            <defs>
+              <linearGradient id="grad1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#6366f1"/>
+                <stop offset="100%" stop-color="#8b5cf6"/>
+              </linearGradient>
+              <linearGradient id="grad2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#8b5cf6"/>
+                <stop offset="100%" stop-color="#a78bfa"/>
+              </linearGradient>
+              <linearGradient id="grad3" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#a78bfa"/>
+                <stop offset="100%" stop-color="#c4b5fd"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">CubixAI</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#features">产品</a></li>
+        <li><a href="#solutions">解决方案</a></li>
+        <li><a href="#cases">案例</a></li>
+        <li><a href="#team">团队</a></li>
+        <li><a href="#pricing">定价</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="btn-ghost">登录</a>
+        <a href="#contact" class="btn-primary">免费试用</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#features">产品</a></li>
+      <li><a href="#solutions">解决方案</a></li>
+      <li><a href="#cases">案例</a></li>
+      <li><a href="#team">团队</a></li>
+      <li><a href="#pricing">定价</a></li>
+      <li><a href="#contact" class="btn-primary-mobile">免费试用</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        新一代企业 AI 平台正式发布
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h1 class="hero-title">
+        用 <span class="gradient-text">AI 智能</span><br/>
+        重新定义业务边界
+      </h1>
+      <p class="hero-desc">
+        CubixAI 为企业提供全栈 AI 解决方案，从数据洞察到智能决策，
+        帮助您的团队解锁超越人类极限的生产力。
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-hero-primary">
+          开始免费试用
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#features" class="btn-hero-ghost">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2"/><path d="M8 6.5l5 3.5-5 3.5V6.5z" fill="currentColor"/></svg>
+          观看演示
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">企业客户</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">99.9%</span>
+          <span class="stat-label">服务可用性</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">3×</span>
+          <span class="stat-label">平均效率提升</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label">技术支持</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero visual -->
+    <div class="hero-visual">
+      <div class="dashboard-mockup">
+        <div class="mockup-header">
+          <div class="mockup-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="mockup-title">CubixAI Dashboard</span>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-sidebar">
+            <div class="sidebar-item active">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="5" height="5" rx="1" fill="currentColor"/><rect x="10" y="1" width="5" height="5" rx="1" fill="currentColor"/><rect x="1" y="10" width="5" height="5" rx="1" fill="currentColor"/><rect x="10" y="10" width="5" height="5" rx="1" fill="currentColor"/></svg>
+              总览
+            </div>
+            <div class="sidebar-item">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              模型
+            </div>
+            <div class="sidebar-item">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/></svg>
+              分析
+            </div>
+            <div class="sidebar-item">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M3 4h10M3 12h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              报告
+            </div>
+          </div>
+          <div class="mockup-content">
+            <div class="mockup-chart">
+              <div class="chart-bars">
+                <div class="bar" style="height:40%"></div>
+                <div class="bar" style="height:65%"></div>
+                <div class="bar" style="height:50%"></div>
+                <div class="bar" style="height:80%"></div>
+                <div class="bar" style="height:60%"></div>
+                <div class="bar active" style="height:95%"></div>
+                <div class="bar" style="height:75%"></div>
+              </div>
+            </div>
+            <div class="mockup-cards">
+              <div class="mini-card">
+                <span class="mini-label">准确率</span>
+                <span class="mini-value">98.7%</span>
+                <span class="mini-trend up">+2.1%</span>
+              </div>
+              <div class="mini-card">
+                <span class="mini-label">处理量</span>
+                <span class="mini-value">1.2M</span>
+                <span class="mini-trend up">+15%</span>
+              </div>
+            </div>
+            <div class="mockup-ai-chat">
+              <div class="chat-bubble user">分析本月销售趋势</div>
+              <div class="chat-bubble ai">
+                <span class="typing-indicator">
+                  <span></span><span></span><span></span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted By -->
+  <section class="trusted">
+    <div class="container">
+      <p class="trusted-label">受到全球领先企业信赖</p>
+      <div class="trusted-logos">
+        <div class="logo-item">Microsoft</div>
+        <div class="logo-item">Alibaba</div>
+        <div class="logo-item">Tencent</div>
+        <div class="logo-item">ByteDance</div>
+        <div class="logo-item">Baidu</div>
+        <div class="logo-item">NetEase</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">核心产品</div>
+        <h2 class="section-title">AI 驱动的全套工具</h2>
+        <p class="section-desc">从数据处理到智能决策，CubixAI 提供一站式 AI 能力平台</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card featured">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3l9 5v12l-9 5-9-5V8l9-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v17M5 8l9 5 9-5" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>智能知识引擎</h3>
+          <p>将非结构化文档、数据库、API 融合为统一知识图谱，实现毫秒级精准检索与推理。</p>
+          <ul class="feature-list">
+            <li>多模态文档理解</li>
+            <li>实时知识更新</li>
+            <li>语义向量检索</li>
+          </ul>
+          <a href="#" class="feature-link">了解更多 →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" stroke="currentColor" stroke-width="2"/><path d="M14 9v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>自动化工作流</h3>
+          <p>可视化编排复杂业务流程，AI Agent 自主完成数据采集、分析、决策全链路。</p>
+          <a href="#" class="feature-link">了解更多 →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="3" width="22" height="22" rx="3" stroke="currentColor" stroke-width="2"/><path d="M8 14h12M8 10h12M8 18h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>实时数据分析</h3>
+          <p>流式处理 TB 级数据，自动生成洞察报告，异常检测准确率高达 99.2%。</p>
+          <a href="#" class="feature-link">了解更多 →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 20l6-6 4 4 6-8 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>预测性决策</h3>
+          <p>基于历史数据与市场信号，提前 72 小时预测趋势，为关键决策提供量化依据。</p>
+          <a href="#" class="feature-link">了解更多 →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C8.477 4 4 8.477 4 14s4.477 10 10 10 10-4.477 10-10S19.523 4 14 4z" stroke="currentColor" stroke-width="2"/><path d="M14 8v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>多语言 NLP</h3>
+          <p>支持 50+ 语言的自然语言处理，覆盖情感分析、实体识别、文本摘要等场景。</p>
+          <a href="#" class="feature-link">了解更多 →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="8" width="10" height="12" rx="2" stroke="currentColor" stroke-width="2"/><rect x="15" y="4" width="10" height="16" rx="2" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>API 生态集成</h3>
+          <p>500+ 预构建连接器，与主流 ERP、CRM、云服务无缝集成，5 分钟完成接入。</p>
+          <a href="#" class="feature-link">了解更多 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions Section -->
+  <section class="solutions" id="solutions">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">行业解决方案</div>
+        <h2 class="section-title">为每个行业深度定制</h2>
+        <p class="section-desc">针对不同行业痛点，提供开箱即用的 AI 解决方案</p>
+      </div>
+
+      <div class="solutions-tabs">
+        <div class="tab-nav">
+          <button class="tab-btn active" data-tab="finance">金融科技</button>
+          <button class="tab-btn" data-tab="retail">零售电商</button>
+          <button class="tab-btn" data-tab="health">医疗健康</button>
+          <button class="tab-btn" data-tab="mfg">智能制造</button>
+        </div>
+
+        <div class="tab-content active" id="tab-finance">
+          <div class="solution-layout">
+            <div class="solution-info">
+              <h3>金融智能决策平台</h3>
+              <p>赋能银行、保险、证券企业，实现风险实时监控、智能合规审查和个性化理财推荐。</p>
+              <ul class="solution-points">
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  信用风险评估准确率提升 40%
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  反欺诈检测响应时间 &lt;50ms
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  合规报告自动生成，效率提升 80%
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  个性化推荐转化率提升 3 倍
+                </li>
+              </ul>
+              <a href="#contact" class="btn-solution">申请演示</a>
+            </div>
+            <div class="solution-visual finance-visual">
+              <div class="visual-card">
+                <div class="vc-header">风险评估实时看板</div>
+                <div class="risk-meter">
+                  <div class="risk-bar low">低风险 <span>67%</span></div>
+                  <div class="risk-bar med">中风险 <span>23%</span></div>
+                  <div class="risk-bar high">高风险 <span>10%</span></div>
+                </div>
+                <div class="vc-footer">今日处理 124,872 笔交易</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-retail">
+          <div class="solution-layout">
+            <div class="solution-info">
+              <h3>零售智能增长引擎</h3>
+              <p>整合线上线下数据，驱动个性化营销、智能选品和库存优化。</p>
+              <ul class="solution-points">
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  用户画像精准度提升 60%
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  库存周转率提升 35%
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  营销 ROI 平均提升 2.5 倍
+                </li>
+              </ul>
+              <a href="#contact" class="btn-solution">申请演示</a>
+            </div>
+            <div class="solution-visual retail-visual">
+              <div class="visual-card">
+                <div class="vc-header">销售预测分析</div>
+                <div class="sparkline">
+                  <svg viewBox="0 0 200 60" fill="none" preserveAspectRatio="none">
+                    <path d="M0 50 L30 40 L60 45 L90 20 L120 30 L150 10 L200 15" stroke="#6366f1" stroke-width="2" fill="none"/>
+                    <path d="M0 50 L30 40 L60 45 L90 20 L120 30 L150 10 L200 15 L200 60 L0 60Z" fill="url(#sparkGrad)"/>
+                    <defs><linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6366f1" stop-opacity="0.3"/><stop offset="100%" stop-color="#6366f1" stop-opacity="0"/></linearGradient></defs>
+                  </svg>
+                </div>
+                <div class="vc-footer">预测准确率 94.3%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-health">
+          <div class="solution-layout">
+            <div class="solution-info">
+              <h3>医疗 AI 辅助诊断</h3>
+              <p>辅助医生进行影像分析、病历理解和治疗方案推荐，提升诊疗效率与质量。</p>
+              <ul class="solution-points">
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  影像识别准确率 97.8%
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  诊断时间缩短 65%
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  符合 HIPAA/GDPR 数据合规要求
+                </li>
+              </ul>
+              <a href="#contact" class="btn-solution">申请演示</a>
+            </div>
+            <div class="solution-visual health-visual">
+              <div class="visual-card">
+                <div class="vc-header">AI 辅助诊断结果</div>
+                <div class="diagnosis-list">
+                  <div class="diagnosis-item"><span class="d-name">肺结节检测</span><span class="d-score high-conf">97.2%</span></div>
+                  <div class="diagnosis-item"><span class="d-name">心电图分析</span><span class="d-score high-conf">95.8%</span></div>
+                  <div class="diagnosis-item"><span class="d-name">病理切片</span><span class="d-score med-conf">89.4%</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-mfg">
+          <div class="solution-layout">
+            <div class="solution-info">
+              <h3>智能制造质检系统</h3>
+              <p>视觉 AI + 传感器数据融合，实现生产线实时质检与预测性维护。</p>
+              <ul class="solution-points">
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  缺陷检测准确率 99.5%
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  设备故障预测提前量 72 小时
+                </li>
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg>
+                  生产损耗降低 28%
+                </li>
+              </ul>
+              <a href="#contact" class="btn-solution">申请演示</a>
+            </div>
+            <div class="solution-visual mfg-visual">
+              <div class="visual-card">
+                <div class="vc-header">设备健康监控</div>
+                <div class="health-grid">
+                  <div class="health-cell ok">A1 ✓</div>
+                  <div class="health-cell ok">A2 ✓</div>
+                  <div class="health-cell warn">B1 !</div>
+                  <div class="health-cell ok">B2 ✓</div>
+                  <div class="health-cell ok">C1 ✓</div>
+                  <div class="health-cell ok">C2 ✓</div>
+                </div>
+                <div class="vc-footer">在线设备 58/60 台</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases Section -->
+  <section class="cases" id="cases">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">客户案例</div>
+        <h2 class="section-title">他们用 CubixAI 做到了什么</h2>
+      </div>
+      <div class="cases-grid">
+        <div class="case-card">
+          <div class="case-metric">
+            <span class="metric-number">340%</span>
+            <span class="metric-label">ROI 提升</span>
+          </div>
+          <p class="case-quote">"CubixAI 的智能分析引擎帮助我们将营销预算利用率从 42% 提升到 91%，3 个月内实现了完全投资回收。"</p>
+          <div class="case-author">
+            <div class="author-avatar">王</div>
+            <div>
+              <div class="author-name">王浩然</div>
+              <div class="author-title">某头部电商平台 CTO</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card featured">
+          <div class="case-metric">
+            <span class="metric-number">80%</span>
+            <span class="metric-label">人工成本降低</span>
+          </div>
+          <p class="case-quote">"自动化客服系统上线后，我们将人工客服数量减少了 80%，同时客户满意度从 78 分提升到 94 分。"</p>
+          <div class="case-author">
+            <div class="author-avatar">李</div>
+            <div>
+              <div class="author-name">李思远</div>
+              <div class="author-title">某银行数字化部门负责人</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-card">
+          <div class="case-metric">
+            <span class="metric-number">2.8×</span>
+            <span class="metric-label">生产效率</span>
+          </div>
+          <p class="case-quote">"引入 CubixAI 预测性维护后，我们工厂的计划外停机减少了 73%，年节省维修费用超过 500 万元。"</p>
+          <div class="case-author">
+            <div class="author-avatar">张</div>
+            <div>
+              <div class="author-name">张明磊</div>
+              <div class="author-title">某汽车制造集团运营总监</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">核心团队</div>
+        <h2 class="section-title">由顶尖 AI 专家构成</h2>
+        <p class="section-desc">来自 Google、Meta、DeepMind、CMU 的研究者和工程师，致力于将前沿 AI 带入企业实践</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #6366f1, #8b5cf6)">陈</div>
+          <h4>陈晨光</h4>
+          <p class="team-role">CEO &amp; 联合创始人</p>
+          <p class="team-bio">前 Google Brain 高级研究员，斯坦福 CS 博士，专注于大语言模型与强化学习。</p>
+          <div class="team-tags">
+            <span>LLM</span><span>RL</span><span>深度学习</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #8b5cf6, #a855f7)">林</div>
+          <h4>林雪妮</h4>
+          <p class="team-role">CTO &amp; 联合创始人</p>
+          <p class="team-bio">前 Meta AI 基础架构负责人，MIT 计算机科学博士，擅长大规模分布式系统。</p>
+          <div class="team-tags">
+            <span>分布式系统</span><span>MLOps</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #a855f7, #c084fc)">郭</div>
+          <h4>郭志远</h4>
+          <p class="team-role">首席科学家</p>
+          <p class="team-bio">DeepMind 研究院校友，Nature/Science 论文作者，在 NLP 和计算机视觉领域拥有 40+ 专利。</p>
+          <div class="team-tags">
+            <span>NLP</span><span>CV</span><span>研究</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #c084fc, #e879f9)">赵</div>
+          <h4>赵子涵</h4>
+          <p class="team-role">VP of Product</p>
+          <p class="team-bio">10 年企业软件产品经验，曾主导阿里云 AI 产品从 0 到 1 亿用户的增长历程。</p>
+          <div class="team-tags">
+            <span>产品战略</span><span>用户增长</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">定价方案</div>
+        <h2 class="section-title">按需选择，灵活扩展</h2>
+        <p class="section-desc">所有方案均包含 14 天免费试用，无需信用卡</p>
+      </div>
+
+      <div class="pricing-toggle">
+        <span class="active">按月计费</span>
+        <button class="toggle-switch" id="billingToggle">
+          <span class="toggle-knob"></span>
+        </button>
+        <span>按年计费 <em class="save-badge">省 20%</em></span>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="plan-header">
+            <span class="plan-name">Starter</span>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="¥999" data-yearly="¥799">¥999</span>
+              <span class="price-period">/月</span>
+            </div>
+            <p class="plan-desc">适合初创团队和小微企业</p>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 每月 100 万 API 调用</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 5 个 AI 工作流</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 10GB 知识库存储</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 邮件支持</li>
+            <li class="disabled"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/></svg> 自定义模型训练</li>
+            <li class="disabled"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/></svg> 私有化部署</li>
+          </ul>
+          <a href="#contact" class="btn-plan">开始试用</a>
+        </div>
+
+        <div class="pricing-card popular">
+          <div class="popular-badge">最受欢迎</div>
+          <div class="plan-header">
+            <span class="plan-name">Professional</span>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="¥4,999" data-yearly="¥3,999">¥4,999</span>
+              <span class="price-period">/月</span>
+            </div>
+            <p class="plan-desc">适合成长型企业和中型团队</p>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg> 每月 1000 万 API 调用</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg> 无限 AI 工作流</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg> 500GB 知识库存储</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg> 24/7 在线支持</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg> 自定义模型微调</li>
+            <li class="disabled"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/></svg> 私有化部署</li>
+          </ul>
+          <a href="#contact" class="btn-plan-white">开始试用</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="plan-header">
+            <span class="plan-name">Enterprise</span>
+            <div class="plan-price">
+              <span class="price-amount">定制</span>
+            </div>
+            <p class="plan-desc">适合大型企业和集团客户</p>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 无限 API 调用</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 无限工作流与存储</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 专属技术顾问</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> SLA 99.99% 保障</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 从头训练专属模型</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/></svg> 私有化/混合云部署</li>
+          </ul>
+          <a href="#contact" class="btn-plan">联系销售</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="section-badge">联系我们</div>
+          <h2>准备好开始了吗？</h2>
+          <p>填写表单，我们的专家团队将在 2 小时内与您取得联系，为您定制专属 AI 转型方案。</p>
+          <div class="contact-badges">
+            <div class="c-badge">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2a8 8 0 100 16A8 8 0 0010 2z" stroke="currentColor" stroke-width="2"/><path d="M10 6v4l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              2 小时响应
+            </div>
+            <div class="c-badge">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l4 4 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              14 天免费试用
+            </div>
+            <div class="c-badge">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="3" y="3" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/></svg>
+              无需信用卡
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>姓名</label>
+              <input type="text" placeholder="您的姓名" required />
+            </div>
+            <div class="form-group">
+              <label>公司</label>
+              <input type="text" placeholder="公司名称" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>邮箱</label>
+            <input type="email" placeholder="work@company.com" required />
+          </div>
+          <div class="form-group">
+            <label>需求描述</label>
+            <select>
+              <option>选择您的主要需求</option>
+              <option>智能客服 / 对话系统</option>
+              <option>数据分析 / 商业智能</option>
+              <option>自动化流程</option>
+              <option>行业专属解决方案</option>
+              <option>其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>附加信息（选填）</label>
+            <textarea rows="3" placeholder="描述您的具体场景或问题..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            提交申请
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">
+            <div class="logo-icon">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                <rect x="2" y="2" width="12" height="12" rx="2" fill="url(#fg1)"/>
+                <rect x="18" y="2" width="12" height="12" rx="2" fill="url(#fg2)" opacity="0.7"/>
+                <rect x="2" y="18" width="12" height="12" rx="2" fill="url(#fg3)" opacity="0.7"/>
+                <rect x="18" y="18" width="12" height="12" rx="2" fill="url(#fg1)"/>
+                <defs>
+                  <linearGradient id="fg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient>
+                  <linearGradient id="fg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+                  <linearGradient id="fg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#c4b5fd"/></linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <span class="logo-text">CubixAI</span>
+          </a>
+          <p>让每个企业都能平等地享用<br/>世界级 AI 技术的力量</p>
+          <div class="social-links">
+            <a href="#" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C5.58 2 2 5.58 2 10c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.35c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.88-1.17-.88-1.17-.72-.49.05-.48.05-.48.8.06 1.22.82 1.22.82.71 1.21 1.86.86 2.31.66.07-.52.28-.86.51-1.06-1.77-.2-3.63-.89-3.63-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.67 7.67 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0018 10c0-4.42-3.58-8-8-8z" fill="currentColor"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M17 3.5a8.37 8.37 0 01-2.4.66 4.19 4.19 0 001.84-2.31c-.81.48-1.71.83-2.66 1.02a4.17 4.17 0 00-7.1 3.8A11.83 11.83 0 013 3.79a4.17 4.17 0 001.29 5.56 4.14 4.14 0 01-1.89-.52v.05a4.17 4.17 0 003.35 4.09 4.2 4.2 0 01-1.88.07 4.17 4.17 0 003.9 2.9A8.37 8.37 0 013 17.29a11.8 11.8 0 006.4 1.87c7.67 0 11.87-6.35 11.87-11.86l-.01-.54A8.47 8.47 0 0023 4.44a8.32 8.32 0 01-2.38.65 4.17 4.17 0 001.83-2.3 8.37 8.37 0 01-2.64 1z" fill="currentColor"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M17 2H3a1 1 0 00-1 1v14a1 1 0 001 1h14a1 1 0 001-1V3a1 1 0 00-1-1zM6.5 15.5h-2v-7h2v7zm-1-8a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 8h-2v-3.5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v3.5h-2v-7h2v1.12c.5-.84 1.44-1.37 2.5-1.37 1.93 0 2.5 1.31 2.5 3.25v4z" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>产品</h5>
+            <ul>
+              <li><a href="#">知识引擎</a></li>
+              <li><a href="#">自动化工作流</a></li>
+              <li><a href="#">数据分析</a></li>
+              <li><a href="#">预测决策</a></li>
+              <li><a href="#">API 文档</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>解决方案</h5>
+            <ul>
+              <li><a href="#">金融科技</a></li>
+              <li><a href="#">零售电商</a></li>
+              <li><a href="#">医疗健康</a></li>
+              <li><a href="#">智能制造</a></li>
+              <li><a href="#">政务服务</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>资源</h5>
+            <ul>
+              <li><a href="#">博客</a></li>
+              <li><a href="#">白皮书</a></li>
+              <li><a href="#">开发者文档</a></li>
+              <li><a href="#">社区论坛</a></li>
+              <li><a href="#">状态页面</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>公司</h5>
+            <ul>
+              <li><a href="#">关于我们</a></li>
+              <li><a href="#">加入我们</a></li>
+              <li><a href="#">媒体报道</a></li>
+              <li><a href="#">合作伙伴</a></li>
+              <li><a href="#">联系我们</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 CubixAI Inc. 保留所有权利</p>
+        <div class="footer-legal">
+          <a href="#">隐私政策</a>
+          <a href="#">服务条款</a>
+          <a href="#">Cookie 设置</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
