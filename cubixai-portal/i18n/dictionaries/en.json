@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "CubixAI — Enterprise AI Platform",
+    "description": "CubixAI delivers production-ready artificial intelligence for the enterprise, from LLM applications to intelligent automation, driving real business growth."
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Book a demo"
+  },
+  "home": {
+    "hero": {
+      "badge": "Enterprise AI Platform",
+      "title": "Reinvent every business decision with AI",
+      "subtitle": "CubixAI packages frontier model capabilities into ready-to-use products and APIs, so your team ships intelligent applications in days, not months.",
+      "primaryCta": "Start free",
+      "secondaryCta": "Book a demo"
+    },
+    "trust": {
+      "title": "Trusted by teams worldwide",
+      "stats": [
+        { "value": "99.9%", "label": "Uptime SLA" },
+        { "value": "500+", "label": "Enterprise customers" },
+        { "value": "40%", "label": "Avg. efficiency gain" },
+        { "value": "20+", "label": "Languages supported" }
+      ]
+    },
+    "features": {
+      "title": "One platform for your core AI capabilities",
+      "subtitle": "From model access to production deployment, CubixAI gives you an end-to-end toolchain.",
+      "items": [
+        {
+          "icon": "brain",
+          "title": "LLM Applications",
+          "desc": "Built-in RAG, agent orchestration and prompt tooling to ship knowledge assistants fast."
+        },
+        {
+          "icon": "bolt",
+          "title": "Intelligent Automation",
+          "desc": "Hand off repetitive workflows to AI agents that process tickets, documents and data."
+        },
+        {
+          "icon": "shield",
+          "title": "Enterprise Security",
+          "desc": "Private deployment, data isolation and granular access control to meet compliance."
+        },
+        {
+          "icon": "chart",
+          "title": "Observability & Analytics",
+          "desc": "Monitor calls, cost and quality across the stack, and optimize with real data."
+        }
+      ]
+    },
+    "solutions": {
+      "title": "Built for every scenario",
+      "subtitle": "Whatever your industry, CubixAI has a path to production.",
+      "items": [
+        { "title": "Smart Support", "desc": "24/7 multilingual support with 60% higher resolution rates." },
+        { "title": "Knowledge Management", "desc": "Make internal docs instantly answerable and capture organizational knowledge." },
+        { "title": "Data Insights", "desc": "Query business data in natural language — everyone becomes an analyst." }
+      ]
+    },
+    "how": {
+      "title": "Launch your AI app in three steps",
+      "steps": [
+        { "step": "01", "title": "Connect data", "desc": "Securely link your knowledge bases, databases and business systems." },
+        { "step": "02", "title": "Configure agents", "desc": "Visually orchestrate models, tools and workflows — no code from scratch." },
+        { "step": "03", "title": "Deploy in one click", "desc": "Ship as a web app, API or embeddable widget, available anywhere." }
+      ]
+    },
+    "cta": {
+      "title": "Ready to put AI to work?",
+      "subtitle": "Try CubixAI today, or talk to our experts about your use case.",
+      "primary": "Start free",
+      "secondary": "Talk to sales"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "We believe AI should be for everyone",
+      "subtitle": "CubixAI removes the barriers to adopting artificial intelligence, so every team can harness its power."
+    },
+    "mission": {
+      "title": "Our mission",
+      "desc": "Turn complex AI technology into simple, reliable, production-ready products that help organizations across every industry create value more efficiently."
+    },
+    "values": {
+      "title": "Our values",
+      "items": [
+        { "title": "Customer first", "desc": "Our success comes from our customers' success — we start from real needs." },
+        { "title": "Technical honesty", "desc": "We never overstate what AI can do; we ship results that hold up." },
+        { "title": "Always evolving", "desc": "We stay curious and humble, growing alongside the frontier." },
+        { "title": "Security by default", "desc": "Data security and privacy are non-negotiable foundations for us." }
+      ]
+    },
+    "team": {
+      "title": "Built by people who love technology",
+      "desc": "Our team comes from leading tech companies and research labs, spanning machine learning, product and engineering, united by one vision."
+    }
+  },
+  "products": {
+    "hero": {
+      "title": "A product suite built for production",
+      "subtitle": "From intelligent assistants to automation platforms, choose the mix that fits your team."
+    },
+    "items": [
+      {
+        "name": "Cubix Assistant",
+        "tagline": "Enterprise AI assistant",
+        "desc": "A conversational assistant grounded in your private knowledge, answering employee and customer questions accurately.",
+        "features": ["Retrieval-augmented answers", "Multi-channel access", "Conversation analytics"]
+      },
+      {
+        "name": "Cubix Flow",
+        "tagline": "AI automation platform",
+        "desc": "Bring AI agents into your business processes with visual orchestration to complete cross-system tasks.",
+        "features": ["Visual workflows", "Tool & API calling", "Human review & fallback"]
+      },
+      {
+        "name": "Cubix API",
+        "tagline": "Developer API",
+        "desc": "A unified model and agent API so engineering teams integrate AI capabilities as code.",
+        "features": ["Unified multi-model interface", "Streaming responses", "Usage & cost controls"]
+      }
+    ],
+    "cta": {
+      "title": "Want a deeper look at a product?",
+      "button": "Book a 1:1 demo"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Get in touch",
+      "subtitle": "Whether it's product questions, partnerships or support, we'd love to hear from you."
+    },
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "How should we call you",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "company": "Company",
+      "companyPlaceholder": "Company name (optional)",
+      "message": "Message",
+      "messagePlaceholder": "Tell us a bit about what you need…",
+      "submit": "Submit",
+      "success": "Thanks for reaching out! We'll get back to you shortly."
+    },
+    "info": {
+      "title": "Other ways to reach us",
+      "emailLabel": "Email",
+      "emailValue": "hello@cubixai.com",
+      "phoneLabel": "Phone",
+      "phoneValue": "+86 400-000-0000",
+      "addressLabel": "Address",
+      "addressValue": "Shanghai, China"
+    }
+  },
+  "footer": {
+    "tagline": "The enterprise AI platform.",
+    "product": "Product",
+    "company": "Company",
+    "resources": "Resources",
+    "links": {
+      "assistant": "Cubix Assistant",
+      "flow": "Cubix Flow",
+      "api": "Cubix API",
+      "about": "About",
+      "contact": "Contact",
+      "careers": "Careers",
+      "docs": "Docs",
+      "blog": "Blog",
+      "status": "Status"
+    },
+    "rights": "All rights reserved."
+  }
+}

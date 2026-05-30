@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "CubixAI — 企业级人工智能平台",
+    "description": "CubixAI 为企业提供可落地的人工智能解决方案,从大模型应用到智能自动化,助力业务增长。"
+  },
+  "nav": {
+    "home": "首页",
+    "products": "产品",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "cta": "预约演示"
+  },
+  "home": {
+    "hero": {
+      "badge": "企业级 AI 平台",
+      "title": "用人工智能,重构企业的每一个决策",
+      "subtitle": "CubixAI 把前沿大模型能力封装为开箱即用的产品与 API,让团队在数天内、而非数月内交付智能应用。",
+      "primaryCta": "免费开始",
+      "secondaryCta": "预约演示"
+    },
+    "trust": {
+      "title": "受到全球团队的信赖",
+      "stats": [
+        { "value": "99.9%", "label": "服务可用性" },
+        { "value": "500+", "label": "企业客户" },
+        { "value": "40%", "label": "平均效率提升" },
+        { "value": "20+", "label": "支持的语言" }
+      ]
+    },
+    "features": {
+      "title": "一个平台,覆盖核心 AI 能力",
+      "subtitle": "从模型接入到生产部署,CubixAI 提供端到端的工具链。",
+      "items": [
+        {
+          "icon": "brain",
+          "title": "大模型应用",
+          "desc": "内置检索增强(RAG)、智能体编排与提示工程工具,快速构建专属知识助手。"
+        },
+        {
+          "icon": "bolt",
+          "title": "智能自动化",
+          "desc": "将重复性流程交给 AI 智能体,自动处理工单、文档与数据,释放人力。"
+        },
+        {
+          "icon": "shield",
+          "title": "企业级安全",
+          "desc": "私有化部署、数据隔离与细粒度权限控制,满足合规与数据主权要求。"
+        },
+        {
+          "icon": "chart",
+          "title": "可观测与分析",
+          "desc": "全链路监控模型调用、成本与效果,用数据持续优化你的 AI 应用。"
+        }
+      ]
+    },
+    "solutions": {
+      "title": "为不同场景而生",
+      "subtitle": "无论你身处哪个行业,CubixAI 都有对应的落地方案。",
+      "items": [
+        { "title": "智能客服", "desc": "7×24 小时多语言客服,解决率提升 60%。" },
+        { "title": "知识管理", "desc": "让企业内部文档秒级可问答,沉淀组织智慧。" },
+        { "title": "数据洞察", "desc": "用自然语言查询业务数据,人人都是分析师。" }
+      ]
+    },
+    "how": {
+      "title": "三步上线你的 AI 应用",
+      "steps": [
+        { "step": "01", "title": "接入数据", "desc": "安全连接你的知识库、数据库与业务系统。" },
+        { "step": "02", "title": "配置智能体", "desc": "可视化编排模型、工具与工作流,无需从零写代码。" },
+        { "step": "03", "title": "一键部署", "desc": "发布为网页、API 或嵌入式组件,随处可用。" }
+      ]
+    },
+    "cta": {
+      "title": "准备好让 AI 为你工作了吗?",
+      "subtitle": "立即体验 CubixAI,或与我们的专家聊聊你的需求。",
+      "primary": "免费开始",
+      "secondary": "联系销售"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "我们相信,AI 应当人人可用",
+      "subtitle": "CubixAI 致力于消除企业落地人工智能的门槛,让每个团队都能驾驭智能的力量。"
+    },
+    "mission": {
+      "title": "我们的使命",
+      "desc": "把复杂的人工智能技术,转化为简单、可靠、可落地的产品,帮助各行各业的组织更高效地创造价值。"
+    },
+    "values": {
+      "title": "我们的价值观",
+      "items": [
+        { "title": "客户至上", "desc": "我们的成功源于客户的成功,一切从真实需求出发。" },
+        { "title": "技术诚实", "desc": "不夸大 AI 的能力,只交付经得起检验的结果。" },
+        { "title": "持续进化", "desc": "保持好奇与谦逊,与前沿技术共同成长。" },
+        { "title": "安全为本", "desc": "数据安全与隐私是我们不可妥协的底线。" }
+      ]
+    },
+    "team": {
+      "title": "由热爱技术的人组成",
+      "desc": "我们的团队来自顶尖科技公司与研究机构,横跨机器学习、产品与工程,因同一个愿景而聚集。"
+    }
+  },
+  "products": {
+    "hero": {
+      "title": "为生产环境打造的 AI 产品矩阵",
+      "subtitle": "从智能助手到自动化平台,选择适合你团队的产品组合。"
+    },
+    "items": [
+      {
+        "name": "Cubix Assistant",
+        "tagline": "企业智能助手",
+        "desc": "基于你的私有知识构建的对话助手,精准回答员工与客户的问题。",
+        "features": ["检索增强问答", "多渠道接入", "对话数据分析"]
+      },
+      {
+        "name": "Cubix Flow",
+        "tagline": "AI 自动化平台",
+        "desc": "用可视化编排把 AI 智能体接入业务流程,自动完成跨系统任务。",
+        "features": ["可视化工作流", "工具与 API 调用", "人审与回退机制"]
+      },
+      {
+        "name": "Cubix API",
+        "tagline": "开发者 API",
+        "desc": "统一的模型与智能体 API,让工程团队以代码方式集成 AI 能力。",
+        "features": ["统一多模型接口", "流式响应", "用量与成本管控"]
+      }
+    ],
+    "cta": {
+      "title": "想深入了解某个产品?",
+      "button": "预约一对一演示"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "联系我们",
+      "subtitle": "无论是产品咨询、商务合作还是技术支持,我们都很乐意倾听。"
+    },
+    "form": {
+      "name": "姓名",
+      "namePlaceholder": "你的称呼",
+      "email": "邮箱",
+      "emailPlaceholder": "you@company.com",
+      "company": "公司",
+      "companyPlaceholder": "公司名称(选填)",
+      "message": "需求描述",
+      "messagePlaceholder": "简单介绍一下你的需求……",
+      "submit": "提交",
+      "success": "感谢你的提交!我们会尽快与你联系。"
+    },
+    "info": {
+      "title": "其他联系方式",
+      "emailLabel": "邮箱",
+      "emailValue": "hello@cubixai.com",
+      "phoneLabel": "电话",
+      "phoneValue": "+86 400-000-0000",
+      "addressLabel": "地址",
+      "addressValue": "中国 · 上海市"
+    }
+  },
+  "footer": {
+    "tagline": "企业级人工智能平台。",
+    "product": "产品",
+    "company": "公司",
+    "resources": "资源",
+    "links": {
+      "assistant": "Cubix Assistant",
+      "flow": "Cubix Flow",
+      "api": "Cubix API",
+      "about": "关于我们",
+      "contact": "联系我们",
+      "careers": "招聘",
+      "docs": "文档",
+      "blog": "博客",
+      "status": "服务状态"
+    },
+    "rights": "保留所有权利。"
+  }
+}
